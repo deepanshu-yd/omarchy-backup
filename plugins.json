@@ -1,0 +1,20 @@
+[
+  {
+    "id": "omaplug",
+    "url": "https://github.com/fross100/omaplug.git",
+    "commit": "64df56e876846247ded550890c52b7b190776b3e",
+    "enabled": true
+  },
+  {
+    "id": "settings-sync",
+    "url": "https://github.com/isaactopo/omarchy-settings-sync.git",
+    "commit": "58d0704c9549a733c8c70ddde7165f2e7fb46445",
+    "enabled": true
+  },
+  {
+    "id": "tornikegomareli.spaces",
+    "url": "https://github.com/tornikegomareli/omarchy-spaces.git",
+    "commit": "751106fc4f7f13e0b406131aaa0abf191e13d40b",
+    "enabled": true
+  }
+]
