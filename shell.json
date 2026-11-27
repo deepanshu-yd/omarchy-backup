@@ -52,7 +52,9 @@
           "id": "omarchy.menu"
         },
         {
-          "id": "tornikegomareli.spaces"
+          "id": "tornikegomareli.spaces",
+          "iconStyle": "color",
+          "showIcons": true
         }
       ],
       "right": [
@@ -79,6 +81,9 @@
         },
         {
           "id": "omarchy.audio"
+        },
+        {
+          "id": "jankeesvw.notification-center"
         },
         {
           "id": "omarchy.power",

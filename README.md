@@ -3,18 +3,19 @@
 Managed by the **settings-sync** Omarchy plugin. Do not edit by hand —
 run `settings-sync-ctl backup --push` on your machine instead.
 
-- Date: 2026-11-27T07:25:13Z
+- Date: 2026-11-27T07:49:54Z
 - Host: Omarchy
 - Theme: Tokyo Night
-- Third-party plugins: 3
+- Third-party plugins: 4
 
-## Plugins (3)
+## Plugins (4)
 
 | Plugin | State | Source |
 |---|---|---|
-| `omaplug` | enabled | https://github.com/fross100/omaplug.git @ 64df56e8 |
+| `jankeesvw.notification-center` | enabled | https://github.com/jankeesvw/omarchy-notification-center.git @ 04f604ec |
+| `omaplug` | enabled | https://github.com/fross100/omaplug.git @ f3566678 |
 | `settings-sync` | enabled | https://github.com/isaactopo/omarchy-settings-sync.git @ 58d0704c |
-| `tornikegomareli.spaces` | enabled | https://github.com/tornikegomareli/omarchy-spaces.git @ 751106fc |
+| `tornikegomareli.spaces` | enabled | https://github.com/tornikegomareli/omarchy-spaces.git @ 0b8ffbd5 |
 
 Restore on a fresh install:
 
