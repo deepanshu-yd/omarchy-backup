@@ -3,7 +3,7 @@
 Managed by the **settings-sync** Omarchy plugin. Do not edit by hand —
 run `settings-sync-ctl backup --push` on your machine instead.
 
-- Date: 2026-11-27T07:49:54Z
+- Date: 2026-11-27T08:10:53Z
 - Host: Omarchy
 - Theme: Tokyo Night
 - Third-party plugins: 4

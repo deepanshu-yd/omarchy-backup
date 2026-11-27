@@ -1,6 +1,6 @@
 {
   "bar": {
-    "background": "opaque",
+    "background": "glassy",
     "layout": {
       "center": [
         {
@@ -20,7 +20,6 @@
       ],
       "centerEnd": [
         {
-          "id": "omarchy.elsewhen",
           "cities": [
             {
               "name": "Kolkata",
@@ -38,7 +37,8 @@
               "name": "London",
               "zone": "Europe/London"
             }
-          ]
+          ],
+          "id": "omarchy.elsewhen"
         },
         {
           "id": "omarchy.weather"
@@ -52,8 +52,8 @@
           "id": "omarchy.menu"
         },
         {
-          "id": "tornikegomareli.spaces",
           "iconStyle": "color",
+          "id": "tornikegomareli.spaces",
           "showIcons": true
         }
       ],
